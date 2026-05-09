@@ -1,1 +1,222 @@
-</h1>Welcome to amazon home</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Business</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f3f3f3;
+      color:#333;
+    }
+
+    /* Header */
+    header{
+      background:#131921;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:bold;
+      color:#ff9900;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff9900;
+    }
+
+    /* Hero Section */
+    .hero{
+      height:90vh;
+      background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:55px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      padding:15px 30px;
+      background:#ff9900;
+      border:none;
+      border-radius:5px;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e68a00;
+    }
+
+    /* Services */
+    .services{
+      padding:60px 40px;
+      text-align:center;
+    }
+
+    .services h2{
+      font-size:38px;
+      margin-bottom:40px;
+      color:#131921;
+    }
+
+    .service-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#131921;
+    }
+
+    /* Banner */
+    .banner{
+      background:#232f3e;
+      color:white;
+      text-align:center;
+      padding:70px 20px;
+    }
+
+    .banner h2{
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    /* Footer */
+    footer{
+      background:#131921;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+      .hero-content h1{
+        font-size:38px;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Amazon Business</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Power Your Business with Amazon</h1>
+      <p>Bulk purchasing, fast delivery, and secure business solutions.</p>
+      <button class="btn">Get Started</button>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>Our Business Services</h2>
+
+    <div class="service-container">
+
+      <div class="card">
+        <h3>Bulk Orders</h3>
+        <p>Buy products in large quantities with exclusive business discounts.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fast Delivery</h3>
+        <p>Quick and reliable shipping solutions for your business needs.</p>
+      </div>
+
+      <div class="card">
+        <h3>Secure Payments</h3>
+        <p>Safe and trusted payment options for businesses worldwide.</p>
+      </div>
+
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Dedicated customer support available anytime you need help.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h2>Start Growing Your Business Today</h2>
+    <p>Join thousands of businesses using Amazon Business solutions.</p>
+    <br>
+    <button class="btn">Register Now</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Amazon Business Clone | Designed with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
